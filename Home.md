@@ -1,1 +1,1 @@
-### Dispay LCD1602 con interface I2C
+### Display LCD1602 con interface I2C
