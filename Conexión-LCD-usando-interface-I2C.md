@@ -1,0 +1,1 @@
+![Interface I2C para LCD](https://raw.github.com/jchorrach/ardu-boat-m/images/LCD_I2C.jpg)
