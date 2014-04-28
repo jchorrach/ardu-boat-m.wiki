@@ -1,1 +1,1 @@
-![Interface I2C para LCD](images/LCD_I2C.jpg?raw=true "Optional Title")
+![Interface I2C para LCD](images/LCD_I2C.jpg?raw=true)
